@@ -1,0 +1,1 @@
+window.NARRATION_LIBRARY=window.NARRATION_LIBRARY||{},window.NARRATION_LIBRARY["guide-beat"]={rev:0,byKey:{}};

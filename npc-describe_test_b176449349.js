@@ -1,0 +1,1 @@
+window.NARRATION_LIBRARY=window.NARRATION_LIBRARY||{},window.NARRATION_LIBRARY["npc-describe"]={rev:0,byKey:{}};

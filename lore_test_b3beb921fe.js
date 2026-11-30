@@ -1,0 +1,1 @@
+window.NARRATION_LIBRARY=window.NARRATION_LIBRARY||{},window.NARRATION_LIBRARY.lore={rev:0,byKey:{}};
